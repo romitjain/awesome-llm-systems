@@ -11,6 +11,8 @@ This repository aims to consolidate resources for learning about systems for LLM
 - [What Every Developer Should Know About GPU Computing](https://blog.codingconfessions.com/p/gpu-computing)
 - [GPU Glossary](https://modal.com/gpu-glossary)
   - A starting point for understanding about GPUs and terms used in GPU programming
+- [Roadmap: Understanding GPU Architecture](https://cvw.cac.cornell.edu/gpu-architecture)
+  - A virtual workshop from Cornell to understand GPU hardware design and operations
 - [Domain specific architectures for AI inference](https://fleetwood.dev/posts/domain-specific-architectures)
   - A primer on what a good GPU architecture looks like
 - [From Online Softmax to FlashAttention](https://courses.cs.washington.edu/courses/cse599m/23sp/notes/flashattn.pdf)
@@ -51,6 +53,7 @@ IMO, understanding parameter arithmetic is the key to performance optimization i
 - [Visualizing 6D Mesh Parallelism](https://main-horse.github.io/posts/visualizing-6d/)
 - [1.5x faster MoE training with custom MXFP8 kernels](https://cursor.com/blog/kernels)
 - [Accelerate ND-Parallel](https://huggingface.co/blog/accelerate-nd-parallel)
+- [Inside FSDP with PyTorch and Ray](https://debnsuma.github.io/my-blog/posts/fsdp-ray-train/)
 - [Quantization is not a compromise — it's the next paradigm - Kimi K2 training](https://x.com/ZhihuFrontier/status/1987125624599970218)
 
 ## Inference
@@ -86,6 +89,8 @@ IMO, understanding parameter arithmetic is the key to performance optimization i
 - [Chasing 6+ TB/s: an MXFP8 quantizer on Blackwell](https://blog.fal.ai/chasing-6-tb-s-an-mxfp8-quantizer-on-blackwell/#/)
     - Notes on packing quantization scales in a format required by downstream GEMM
 - [Implementing a fast Tensor Core matmul on the Ada Architecture](https://www.spatters.ca/mma-matmul#/)
+- [ThunderKittens](https://arxiv.org/abs/2410.20399)
+  - One of the best papers to understand the details about memory heirarchy, tiled layouts and abstractions required for Hopper chips
 - [Advanced Matrix Multiplication Optimization on NVIDIA GPUs](https://salykova.github.io/sgemm-gpu)
 
 ## Communication
