@@ -19,6 +19,7 @@ This repository aims to consolidate resources for learning about systems for LLM
 - [Making Deep Learning Go Brrrr From First Principles](https://horace.io/brrr_intro.html)
 - [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192)
 - [PyTorch and CPU-GPU Synchronizations](https://tomasruizt.github.io/posts/08_cpu_gpu_synchronization/)
+- [This Kernel Was Faster Yesterday](https://standardkernel.com/blog/in-pursuit-of-high-fidelity-gpu-kernel-benchmarking/)
 
 IMO, understanding parameter arithmetic is the key to performance optimization in LLMs.
 
@@ -33,6 +34,8 @@ IMO, understanding parameter arithmetic is the key to performance optimization i
 
 - [TransMLA: MLA Is All You Need](https://arxiv.org/abs/2502.07864)
 - [Beyond Standard LLMs](https://magazine.sebastianraschka.com/p/beyond-standard-llms)
+- [MoE Inference Economics from First Principles](https://www.tensoreconomics.com/p/moe-inference-economics-from-first)
+    - Derives FLOPs, memory, and network communication requirements for Deepseek V3 models in distributed inference
 
 ## Quantization
 
@@ -100,6 +103,8 @@ IMO, understanding parameter arithmetic is the key to performance optimization i
 
 - [Democratizing AI Compute](https://www.modular.com/democratizing-ai-compute)
 - [We reverse-engineered Flash Attention 4](https://modal.com/blog/reverse-engineer-flash-attention-4)
+- [Introduction to PTX](https://dhmnr.sh/posts/intro-to-ptx-optimization/)
+    - Gives a nice introduction of where PTX can be used
 
 ## Labs
 
