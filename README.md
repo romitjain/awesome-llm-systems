@@ -72,6 +72,8 @@ IMO, understanding parameter arithmetic is the key to performance optimization i
 - [One Kernel for All Your GPUs](https://hazyresearch.stanford.edu/blog/2025-09-22-pgl)
 - [Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](https://arxiv.org/pdf/2407.00079)
 - [Inside Kaiju](https://blog.character.ai/technical/inside-kaiju-building-conversational-models-at-scale/)
+- [MineDraft: A Framework for Batch Parallel Speculative Decoding](https://arxiv.org/abs/2603.18016)
+  - Overlaps drafting and verification across two batches in speculative decoding to hide draft latency. Up to +75% throughput, -39% latency. Integrated into vLLM as a plugin.
 
 ## Kernels
 
