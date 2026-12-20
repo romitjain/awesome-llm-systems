@@ -110,6 +110,7 @@ IMO, understanding parameter arithmetic is the key to performance optimization i
 - [We reverse-engineered Flash Attention 4](https://modal.com/blog/reverse-engineer-flash-attention-4)
 - [Introduction to PTX](https://dhmnr.sh/posts/intro-to-ptx-optimization/)
     - Gives a nice introduction of where PTX can be used
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Labs
 
